@@ -1,0 +1,17 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-registrars",
+    "name": "hitechcloud",
+    "license": "MIT",
+    "category": "registrar",
+    "description": {
+        "name": "HiTechCloud",
+        "tagline": "Register, transfer and manage domains through the HiTechCloud User API (production or OTE sandbox)."
+    },
+    "authors": [
+        {
+            "name": "HiTechCloud",
+            "homepage": "https://hitechcloud.vn"
+        }
+    ]
+}
