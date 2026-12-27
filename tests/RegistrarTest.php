@@ -212,4 +212,19 @@ final class RegistrarTest extends TestCase
         $this->api->on('GET /domain/name/example.com', ['details' => []]);
         self::assertStringContainsString('not in your HiTechCloud account', hitechcloud_GetNameservers($this->params())['error']);
     }
+
+    public function testRegistrarLockReadsUserApiRegistrarLockKey(): void
+    {
+        // Real User API shape of GET /domain/@id/reglock (userapi domain_reglock).
+        Links::save(Links::DOMAIN, 31, 'ote', ['remote_id' => 700000031]);
+        $this->api->on('GET /domain/700000031/reglock', ['success' => true, 'registrar_lock' => '1']);
+        self::assertSame('locked', hitechcloud_GetRegistrarLock($this->params()));
+    }
+
+    public function testRegistrarUnlockedReadsUserApiRegistrarLockKey(): void
+    {
+        Links::save(Links::DOMAIN, 31, 'ote', ['remote_id' => 700000031]);
+        $this->api->on('GET /domain/700000031/reglock', ['success' => true, 'registrar_lock' => false]);
+        self::assertSame('unlocked', hitechcloud_GetRegistrarLock($this->params()));
+    }
 }
