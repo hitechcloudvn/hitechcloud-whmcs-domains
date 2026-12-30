@@ -1,9 +1,18 @@
-# HiTechCloud tên miền cho WHMCS
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud Tên miền cho WHMCS: Đăng ký, chuyển về, gia hạn tên miền .vn và quốc tế từ WHMCS"></p>
 
-[English](README.md)
+# HiTechCloud Tên miền cho WHMCS
 
-Module registrar WHMCS `hitechcloud`: đăng ký, chuyển về và quản lý tên miền qua User API công
-khai của my.hitechcloud.vn. Cần addon lõi [hitechcloud-whmcs-core](https://github.com/hitechcloudvn/hitechcloud-whmcs-core).
+[English](README.md) · **Tiếng Việt**
+
+Module registrar WHMCS `hitechcloud` dành cho đại lý HiTechCloud. Module đăng ký, chuyển về, gia hạn và quản lý tên miền qua User API công khai của [my.hitechcloud.vn](https://my.hitechcloud.vn), trả từng đơn bằng số dư của bạn. Cần addon lõi [hitechcloud-whmcs-core](https://github.com/hitechcloudvn/hitechcloud-whmcs-core) từ bản 0.1.1; có thể dùng luôn token lưu trong addon.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-whmcs-domains-vi.pptx), [PDF](docs/presentation/hitechcloud-whmcs-domains-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Module registrar làm được gì: Đăng ký và chuyển về; Gia hạn và đồng bộ; Nameserver và DNS; Khoá và mã EPP; Ẩn thông tin chủ thể; Nhập giá TLD"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Kiểm tra tên → Tạo liên hệ → Đặt tên miền → Trả bằng số dư"></p>
 
 ## Ánh xạ hàm
 
@@ -35,3 +44,7 @@ User API không có, nên không làm (WHMCS hiển thị là không hỗ trợ)
 ## Giấy phép
 
 MIT, xem [LICENSE](LICENSE).
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)
